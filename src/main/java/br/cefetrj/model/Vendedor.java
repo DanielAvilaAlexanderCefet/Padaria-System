@@ -1,4 +1,4 @@
 package br.cefetrj.model;
-public class Vendedor extends Usuario {
+public class Vendedor extends Funcionario {
 
 }

@@ -1,7 +1,5 @@
 package br.cefetrj.security;
 
-public package br.cefetrj.security;
-
 import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
@@ -33,6 +31,4 @@ public class CustomAuthEntryPoint implements AuthenticationEntryPoint {
 
         new ObjectMapper().writeValue(response.getOutputStream(), body);
     }
-} {
-    
 }
