@@ -1,20 +1,37 @@
-package br.cefetrj.model;
-public class Usuario extends Entidade {
-    public String nome;
-    public String senha;
 
-    public String getNome() {
-        return nome;
+package br.cefetrj.model;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "usuarios")
+public class Usuario extends Pessoa {
+
+    private String email;
+    private boolean ativo;
+    private String papel; // e.g., "ADMIN", "NORMAL"
+
+    public String getEmail() {
+        return email;
     }
-    public void setNome(String nome) {
-        this.nome = nome;
+
+    public void setEmail(String email) {
+        this.email = email;
     }
-    
-    public String getSenha() {
-        return senha;
+
+    public boolean isAtivo() {
+        return ativo;
     }
-    public void setSenha(String senha) {
-        this.senha = senha;
+
+    public void setAtivo(boolean ativo) {
+        this.ativo = ativo;
     }
-    
+
+    public String getPapel() {
+        return papel;
+    }
+
+    public void setPapel(String papel) {
+        this.papel = papel;
+    }
 }

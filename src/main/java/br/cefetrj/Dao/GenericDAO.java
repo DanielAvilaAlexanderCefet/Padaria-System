@@ -1,4 +1,4 @@
-package br.cefetrj.Dao;
+package br.cefetrj.dao;
 
 import java.util.List;
 

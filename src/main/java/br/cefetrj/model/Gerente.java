@@ -1,5 +1,5 @@
 package br.cefetrj.model;
-public class Gerente extends Usuario {
+public class Gerente extends Funcionario {
 
      
 }

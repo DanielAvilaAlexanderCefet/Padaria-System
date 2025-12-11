@@ -1,7 +1,7 @@
 package br.cefetrj.servlet;
 
 
-import br.cefetrj.Dao.GenericDAO;
+import br.cefetrj.dao.GenericDAO;
 import br.cefetrj.model.Entidade;
 import br.cefetrj.model.Usuario;
 import jakarta.servlet.http.*;
